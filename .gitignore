@@ -6,3 +6,4 @@ build.js
 main.ts
 tsconfig.json
 types.d.ts
+.gitignore
