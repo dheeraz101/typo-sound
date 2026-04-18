@@ -1,0 +1,10 @@
+{
+  "id": "typo-sound",
+  "name": "Typo Sound",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Plays a short sound when Obsidian spellcheck marks the previous word as a typo.",
+  "author": "Dheeraz",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}

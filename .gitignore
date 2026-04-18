@@ -1,0 +1,8 @@
+node_modules/
+*.zip
+package-lock.json
+package.json
+build.js
+main.ts
+tsconfig.json
+types.d.ts
